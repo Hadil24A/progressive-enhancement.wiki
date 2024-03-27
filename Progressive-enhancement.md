@@ -1,4 +1,3 @@
-# Progressive enhancement
 ## Component 1: File upload  
 ### Analyseren
 **Wat doet dit component en wat de core functionaliteit is?**
