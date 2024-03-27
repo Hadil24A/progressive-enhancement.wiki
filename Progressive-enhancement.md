@@ -16,6 +16,8 @@ Om een afbeelding up te loaden heb je een `input` nodig. Je geeft dat de `type="
 <img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/5ff0427f-1987-480b-8021-92c6304f5d47" width="500px">
 
 [MDN `input type='file'`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file)
+https://medium.com/geekculture/how-to-preview-images-before-upload-with-javascript-3420e3cd2f1c
+https://dev.to/jaymeeu/how-to-create-a-custom-image-uploader-with-image-preview-36lb
 
 ### Ontwerpen
 **Breakdownschets**
