@@ -88,3 +88,6 @@ Via github pages heb ik de 'site' live gezet.
 
 > Safari on mobile
 <img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/8e85fe3d-0c99-463f-8290-e78dd71678a6" height="400px">
+
+> Opera gx
+<img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/08502b99-8b7e-4801-8973-363a436d2db9" width="400px">
