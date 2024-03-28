@@ -76,3 +76,6 @@ Via github pages heb ik de 'site' live gezet.
 
 ### Testen
 **Test op verschillende browsers en devices.**
+
+> Chrome, Canary & Edge
+<img src= "https://github.com/Hadil24A/progressive-enhancement/assets/144008714/ee7640c2-84f2-4694-a8fa-d7bab23d1a94" width="400px">
