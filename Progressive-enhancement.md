@@ -79,3 +79,12 @@ Via github pages heb ik de 'site' live gezet.
 
 > Chrome, Canary & Edge
 <img src= "https://github.com/Hadil24A/progressive-enhancement/assets/144008714/ee7640c2-84f2-4694-a8fa-d7bab23d1a94" width="400px">
+
+
+> Chrome on mobile, Samsung internet
+<img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/84cd6557-1bac-4be8-89bb-ccc7213d66fc" height="400px">
+<img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/b51f5b25-fd9f-4b4f-9eca-0f6eb2110032" height="400px">
+
+
+> Safari on mobile
+<img src="https://github.com/Hadil24A/progressive-enhancement/assets/144008714/8e85fe3d-0c99-463f-8290-e78dd71678a6" height="400px">
