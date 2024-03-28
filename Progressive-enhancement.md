@@ -46,46 +46,9 @@ Om een afbeelding up te loaden heb je een `input` nodig. Je geeft dat de `type="
 **CSS** 
 
 Voor de stijling heb ik het filmpje proberen na te maken.
-```
-                <style>
-                         .image-preview-container {
-                                background: var(--green);
-                                background-position: center;
-                                border: 0.3em solid rgb(45 45 45 / .5);
-                                cursor: pointer;
-                                display: block;
-                                margin: 1em;
-                                padding: 10em;
-                                text-align: center;
-                                width: 30em;
-                                border-radius: 8px;
-                        }
 
-                        .fdnd-button {
-                                margin: 1em;
-                        }
+<img src= "https://github.com/Hadil24A/progressive-enhancement/assets/144008714/25764253-7650-4b70-bec4-e9c5e4114e39" width= "200px">
 
-
-                         img {
-                                display: none;
-                                width: 100%;
-                         }
-
-
-                         input {
-                                display: none;
-                        }
-
-
-                        .image-preview-container label {
-                                display: block;
-                                margin-left: auto;
-                                color: black;
-                                font-weight: 800;
-                                cursor: pointer;
-                        }
-                </style>
-```
 **JavaScript**
 Ik heb de JavaScript-code gebouwd met behulp van de bronnen hierboven.
 ```
