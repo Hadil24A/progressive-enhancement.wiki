@@ -69,5 +69,10 @@ Ik heb de JavaScript-code gebouwd met behulp van de bronnen hierboven.
                         input.addEventListener("change", previewImage);
                 </script>
 ```
+### Integreren
+Via github pages heb ik de 'site' live gezet.
+
+[Live URL](https://hadil24a.github.io/progressive-enhancement/file.html)
+
 ### Testen
 **Test op verschillende browsers en devices.**
