@@ -1,3 +1,6 @@
+#### [Commit](https://github.com/Hadil24A/progressive-enhancement/commit/5e0ebd4a90aad6fcc1c790905016aa73bd130cf5)
+
+
 ## File upload
 Ik heb de site more plesurable gemaakt door een animatie toe te voegen aan de 'upload' button.
 
@@ -90,6 +93,3 @@ details[open] summary::before {
   transform: rotate(450deg) scale(1.2);
 }
 ```
-
-
-
