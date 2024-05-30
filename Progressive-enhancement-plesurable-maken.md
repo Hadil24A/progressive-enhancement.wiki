@@ -47,3 +47,49 @@ let button = document.querySelector('.fdnd-button');
 	});
 });
 ```
+
+## Frequently asked questions
+Ik heb de markering aangepast en een animatie toegevoegd. Hiervoor heb ik geen JavaScript gebruikt, maar wel een animatie toegepast bij `details[open]`. Ook heb ik een keyframes animatie toegevoegd.
+
+<img src="https://i.imgur.com/E6UHe6V.gif" width="800px">
+
+**Open details animation:**
+
+```
+     details {
+      border: 2px solid black;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 2em;
+      padding: 1em;
+      width: max-content;
+      border: solid 3px rosybrown;
+    }
+
+@keyframes opening {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+```
+
+**Details marker animation:** 
+
+```
+details summary::before {
+  content: "🡢";
+  display: inline-block;
+  margin-right: 10px;
+  transition: transform 0.8s ease;
+}
+
+details[open] summary::before {
+  transform: rotate(450deg) scale(1.2);
+}
+```
+
+
+
